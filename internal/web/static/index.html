@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kilnfeed dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>kilnfeed</h1>
+    <p>Rotary kiln feed scale coordination</p>
+  </header>
+  <main>
+    <section id="status">
+      <h2>Kiln status</h2>
+      <dl>
+        <dt>Kiln state</dt><dd id="kiln-state">—</dd>
+        <dt>Feed state</dt><dd id="feed-state">—</dd>
+        <dt>Rotation RPM</dt><dd id="rpm">—</dd>
+        <dt>Total fed (kg)</dt><dd id="fed-kg">—</dd>
+      </dl>
+    </section>
+    <section id="stats">
+      <h2>Feed statistics</h2>
+      <dl>
+        <dt>Mean rate (tph)</dt><dd id="mean-tph">—</dd>
+        <dt>Peak rate (tph)</dt><dd id="peak-tph">—</dd>
+        <dt>Samples</dt><dd id="samples">—</dd>
+        <dt>Trim events</dt><dd id="trim-events">—</dd>
+      </dl>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
