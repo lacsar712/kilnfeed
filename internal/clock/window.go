@@ -19,7 +19,10 @@ func NewPreheatWindow(clk Clock, duration time.Duration) *PreheatWindow {
 }
 
 func (w *PreheatWindow) Active(anchor time.Time) bool {
-	return time.Since(anchor) < w.duration
+	// Bind the hold window to the process clock so it advances with the
+	// kiln beat and freezes when the bench clock is paused, instead of the
+	// real-time wall clock.
+	return w.clk.Now().Sub(anchor) < w.duration
 }
 
 func (w *PreheatWindow) Require(anchor time.Time) error {
