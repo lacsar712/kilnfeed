@@ -55,9 +55,6 @@ func (f *KilnFSM) State() model.KilnState { return f.state }
 func (f *KilnFSM) Apply(ctx context.Context, event string) error {
 	next, err := MustKiln(f.state, event)
 	if err != nil {
-		if FeedDrivePulse != nil {
-			FeedDrivePulse()
-		}
 		return err
 	}
 	prev := f.state
