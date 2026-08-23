@@ -14,5 +14,5 @@ func (a *App) ValidateWeightDrift(ctx context.Context, netKg float64) error {
 	if netKg <= a.cfg.WeightDriftMaxKg {
 		return nil
 	}
-	return fmt.Errorf("weight: %v", model.ErrWeightDrift)
+	return fmt.Errorf("weight: %w", model.ErrWeightDrift)
 }
