@@ -14,7 +14,7 @@ func (a *App) ExecutePlan(ctx context.Context, plan PreheatPlan) error {
 	if a.preheatSched == nil {
 		return nil
 	}
-	return a.preheatSched.InstallPreheatPlanCtx(context.Background(), clock.PreheatPlan{RampSteps: plan.RampSteps}, "preheat-plan")
+	return a.preheatSched.InstallPreheatPlanCtx(ctx, clock.PreheatPlan{RampSteps: plan.RampSteps}, "preheat-plan")
 }
 
 func (a *App) PreheatStepsDone() int {
