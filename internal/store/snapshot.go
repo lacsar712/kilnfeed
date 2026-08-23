@@ -98,6 +98,9 @@ type FeedSnapshot struct {
 
 func CloneFeedSnapshot(s FeedSnapshot) FeedSnapshot {
 	out := FeedSnapshot{Kiln: s.Kiln}
-	out.RampSteps = s.RampSteps
+	if len(s.RampSteps) > 0 {
+		out.RampSteps = make([]RampStep, len(s.RampSteps))
+		copy(out.RampSteps, s.RampSteps)
+	}
 	return out
 }
