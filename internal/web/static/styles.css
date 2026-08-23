@@ -1,0 +1,40 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 1rem 2rem;
+  background: #1a1a2e;
+  color: #eee;
+}
+
+header h1 {
+  margin: 0;
+  color: #e94560;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+section {
+  background: #16213e;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem 1rem;
+}
+
+dt {
+  color: #a0a0b0;
+}
+
+dd {
+  margin: 0;
+  font-weight: 600;
+}
