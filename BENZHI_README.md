@@ -1,6 +1,6 @@
-# HookRelay
+# kilnfeed
 
-Signed ingress + reliable outbound webhook delivery (retry, circuit breaker, rate limit, DLQ, replay).
+kilnfeed 是一套回转窑进料秤协调工业过程控制系统，用于地磅集成、进料节拍与过程联锁。
 
 ## Requirements
 
